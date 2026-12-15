@@ -182,6 +182,26 @@
                 "company" : "Everyday Health LLC"                    
             },      
             {
+                "name": "capa-athletics",
+                "title": "CAPA Athletics Fundraising Platform",
+                "imgPath": "photos/project-capa-athletics.jpg",
+                "projectLink": "https://capa-athletics.vercel.app",
+                "descriptionHtml" : "Designed and built the website, CMS and donor CRM for CAPA Athletics, a 501(c)(3) youth sports nonprofit. A multi-page fundraising site (enrollment, sponsorship, general giving and a seasonal raffle campaign) with conversion-focused copy and UX for three distinct donor audiences. A custom lightweight CMS with Google OAuth admin access and a self-service family portal lets non-technical staff manage content, photos and sponsor listings without developer involvement. A serverless (Node.js/Vercel) automation pipeline uses Gmail SMTP for notifications and confirmations and the Google Sheets API for a live donor/sponsor CRM, tracking and attributing every submission by athlete for fundraising credit. Scoped, role-based access control (Google Sign-In, family-level data isolation) protects family records while still enabling full self-service editing.",
+                "technologies": [
+                    { "name": "HTML5" },
+                    { "name": "CSS3" },
+                    { "name": "JavaScript" },
+                    { "name": "JSON" },
+                    { "name": "Node.js" },
+                    { "name": "Vercel Serverless Functions" },
+                    { "name": "Google OAuth / Google Sign-In" },
+                    { "name": "Google Sheets API" },
+                    { "name": "Gmail SMTP (Nodemailer)" },
+                    { "name": "GitHub API" }
+                ],
+                "company" : "CAPA Athletics"
+            },
+            {
                 "name": "devotional-site",
                 "title": "My Personal Devotional Website",
                 "imgPath": "photos/project-devotional.png",
