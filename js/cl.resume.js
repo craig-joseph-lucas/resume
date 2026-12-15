@@ -233,7 +233,7 @@ var CL = Window.CL || {};
 			pdf : function () {
 			
 				this.$jq.$pdf.on("click.pdf", function (e) {
-					w.open("LucasCraigResume.pdf?v2");
+					w.open("LucasCraigResume.pdf?v3");
 					e.preventDefault();
 				});
 				
@@ -288,7 +288,7 @@ var CL = Window.CL || {};
                 var html,
                     _self = this;
                 
-                $.getJSON('js/portfolio-pages.json', function (data) {                    
+                $.getJSON('js/portfolio-pages.json?v=20261215', function (data) {                    
                     _self.Projects.data = data.pages;                
                 });
                 
