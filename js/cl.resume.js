@@ -196,7 +196,7 @@ var CL = Window.CL || {};
 			 */
 			email : function () {
 			
-				var uri = "mailto:?craig.joseph.lucas@gmail.com";
+				var uri = "mailto:craig.joseph.lucas@gmail.com";
 				
 				this.$jq.$email.on("click.email", function (e) {
 					w.open(uri);
