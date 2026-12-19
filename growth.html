@@ -18,7 +18,7 @@
         <div class="col-md-6 pull-right">
                 <ul class="list-inline pull-right hidden-print">
                     <li><button type="button" class="btn btn-default btn-lg" id="print"><span class="glyphicon glyphicon-print"></span> Print</button></li>
-                    <li><a class="btn btn-default btn-lg" href="LucasCraigGrowthResume.pdf?v2" target="_blank" rel="noopener"><span class="glyphicon glyphicon-file"></span> PDF</a></li>
+                    <li><a class="btn btn-default btn-lg" href="LucasCraigGrowthResume.pdf?v3" target="_blank" rel="noopener"><span class="glyphicon glyphicon-file"></span> PDF</a></li>
                     <li><button type="button" class="btn btn-default btn-lg" id="email"><span class="glyphicon glyphicon-envelope"></span> Email me</button></li>
                 </ul>            
         </div>
@@ -137,6 +137,12 @@
                     </h3>
                     <div class="content">
                         <ul>
+                            <li>Led the 2026 LCP program for everydayhealth.com, auditing a 3.1-second LCP baseline and turning it into a sequenced plan for hero images, deferred JavaScript bundles and critical CSS.</li>
+                            <li>Built eh-lcp-perf, a Puppeteer A/B performance lab with throttled runs, outlier rejection and a ranked dashboard (12 experiments, 480 measurements), used to prioritize the LCP backlog before engineering time was committed.</li>
+                            <li>Deferred ad and third-party scripts (Prebid, APS, GPT, DoubleVerify, GTM) behind an LCP gate without breaking ads, consent or analytics, and removed VWO anti-flicker, which could hide pages for up to 2 seconds.</li>
+                            <li>Root-caused a multi-template LCP regression with CrUX field data, separating template-specific issues from sitewide TTFB drift.</li>
+                            <li>Led the evaluation of SpeedCurve replacements (DebugBear, Cortex XCOR, Datadog Synthetics) ahead of SpeedCurve's October 2027 end of life.</li>
+                            <li>Moved the Trade Desk pixel to server-side GTM, and fixed layout shift (CLS) on Tippi, Series Landing and web fonts.</li>
                             <li>Implemented a tool for generating Critical CSS, which helped reduce our FCP and LCP by 2 seconds.</li>
                             <li>Pushed 90% of our pages into the green for our CLS scores.</li>
                             <li>Implemented a tool for creating PageSpeed Insights (PSI) audit reports on a given set of URLs, which helped the product team keep a close eye on our PSI numbers.</li>
@@ -147,6 +153,7 @@
                             <li>Built scripts to streamline common development tasks, which allowed the team to focus more on coding.</li>
                             <li>Implemented CSS and JavaScript coding standards, and reviewed and approved all team front-end code.</li>
                             <li>Learned the back-end codebase and became a full-stack developer to own the entire development track of each component.</li>
+                            <li>Wrote Cursor rules, a skill and agent docs that block React SSR hydration regressions before they reach pull requests.</li>
                             <li>Used AI coding tools (Claude Code, Cursor, GitHub Copilot and ChatGPT) to speed up building testing and performance tooling, freeing more time for hands-on performance engineering.</li>
                         </ul>     
                     </div><!-- /end div.content -->                
@@ -209,10 +216,10 @@
                     <li><strong>Growth &amp; marketing technology:</strong> Google Ads, Meta Ads Manager, GA4 funnel analysis, Google Tag Manager, Meta Pixel and Events Manager, GoHighLevel CRM and workflows, SMS/email nurture, landing-page and quiz-funnel design, conversion optimization</li>
                     <li><strong>Frontend:</strong> <abbr title="Hypertext Markup Language">HTML</abbr>5, <abbr title="Cascading Style Sheets">CSS</abbr>3, <abbr title="Syntactically Awesome Style Sheets/Sassy CSS">Sass/SCSS</abbr>, JavaScript, <abbr title="ECMAScript 6">ES6</abbr>, <abbr title="JavaScript Object Notation">JSON</abbr>, React, Redux, TypeScript, ESLint, Webpack, Gulp, Grunt, Photoshop, Visual Studio, SVN, GitHub</li>
                     <li><strong>Back end &amp; platforms:</strong> Node.js, C#, GraphQL, <abbr title="PHP: Hypertext Preprocessor.">PHP</abbr>, ASP.NET <abbr title="Model View Controller">MVC</abbr> and Web Forms, <abbr title="Internet Information Services">IIS</abbr>, Windows Server, Ruby, Vercel, Sitefinity, Drupal, Movable Type, WordPress, Jekyll, Gatsby, Brightcove, JW Player</li>
-                    <li><strong>Performance &amp; analytics:</strong> Google Analytics (GA4), Google Tag Manager, Google Search Console, SpeedCurve, Chrome UX Report, Omniture, DoubleClick for Publishers</li>
+                    <li><strong>Performance &amp; analytics:</strong> Google Analytics (GA4), Google Tag Manager (including server-side), Google Search Console, SpeedCurve, Chrome UX Report (CrUX), Lighthouse, DebugBear, Puppeteer, Omniture, DoubleClick for Publishers</li>
                     <li><strong>AI-assisted development:</strong> Claude Code, Cursor, GitHub Copilot, ChatGPT</li>
                     <li>Agile (Scrum and Kanban) and Waterfall methodologies</li>
-                    <li><strong>Specialties:</strong> Web Performance Optimization, Core Web Vitals (LCP, CLS, FCP), Critical CSS, Server-Side Rendering, React, Node.js, Technical <abbr title="Search Engine Optimization">SEO</abbr>, Semantic Accessible Markup, Progressive Enhancement and Cross-Browser Compatibility</li>
+                    <li><strong>Specialties:</strong> Web Performance Optimization, Core Web Vitals (LCP, CLS, INP, FCP, TTFB), Critical CSS, Server-Side Rendering, React, Node.js, Technical <abbr title="Search Engine Optimization">SEO</abbr>, Semantic Accessible Markup, Progressive Enhancement and Cross-Browser Compatibility</li>
                 </ul>
             </div>
         </section>
@@ -290,7 +297,7 @@
 <script src="//code.jquery.com/jquery.js"></script>
 <script src="//netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.js"></script>
 <script src="js/mustache.js"></script>
-<script src="js/cl.resume.js?v=20261215b"></script>
+<script src="js/cl.resume.js?v=20261219"></script>
  
         
 <script id="tpl-project" type="text/template">

@@ -88,6 +88,12 @@
                     </h3>
                     <div class="content">
                         <ul>
+                            <li>Led the 2026 LCP program for everydayhealth.com, auditing a 3.1-second LCP baseline and turning it into a sequenced plan for hero images, deferred JavaScript bundles and critical CSS.</li>
+                            <li>Built eh-lcp-perf, a Puppeteer A/B performance lab with throttled runs, outlier rejection and a ranked dashboard (12 experiments, 480 measurements), used to prioritize the LCP backlog before engineering time was committed.</li>
+                            <li>Deferred ad and third-party scripts (Prebid, APS, GPT, DoubleVerify, GTM) behind an LCP gate without breaking ads, consent or analytics, and removed VWO anti-flicker, which could hide pages for up to 2 seconds.</li>
+                            <li>Root-caused a multi-template LCP regression with CrUX field data, separating template-specific issues from sitewide TTFB drift.</li>
+                            <li>Led the evaluation of SpeedCurve replacements (DebugBear, Cortex XCOR, Datadog Synthetics) ahead of SpeedCurve's October 2027 end of life.</li>
+                            <li>Moved the Trade Desk pixel to server-side GTM, and fixed layout shift (CLS) on Tippi, Series Landing and web fonts.</li>
                             <li>Built components for the site's content management system using React, Node.js, C# and Razor.</li>
                             <li>Became the go-to person for solving page performance problems reported by PageSpeed Insights and Core Web Vitals.</li>
                             <li>Implemented a tool for generating Critical CSS, which helped reduce our FCP and LCP by 2 seconds.</li>
@@ -98,6 +104,7 @@
                             <li>Built scripts to streamline common development tasks, which allowed the team to focus more on coding.</li>
                             <li>Implemented CSS and JavaScript coding standards, and reviewed and approved all team front-end code.</li>
                             <li>Learned the back-end codebase and became a full-stack developer to own the entire development track of each component.</li>
+                            <li>Wrote Cursor rules, a skill and agent docs that block React SSR hydration regressions before they reach pull requests.</li>
                             <li>Used AI coding tools (Claude Code, Cursor, GitHub Copilot and ChatGPT) to speed up building testing and performance tooling, freeing more time for hands-on performance engineering.</li>
                         </ul>     
                     </div><!-- /end div.content -->                
@@ -163,10 +170,10 @@
                     <li><abbr title="Hypertext Markup Language">HTML</abbr>5, <abbr title="Cascading Style Sheets">CSS</abbr>3, <abbr title="Syntactically Awesome Style Sheets/Sassy CSS">Sass/SCSS</abbr>, JavaScript, <abbr title="ECMAScript 6">ES6</abbr>, <abbr title="JavaScript Object Notation">JSON</abbr>, Node.js, React, Redux, TypeScript, ESLint, C#, GraphQL, <abbr title="PHP: Hypertext Preprocessor.">PHP</abbr></li>
                     <li>ASP.NET <abbr title="Model View Controller">MVC</abbr> and Web Forms, Webpack, Gulp, Grunt, <abbr title="Internet Information Services">IIS</abbr>, Windows Server, Ruby</li>
                     <li>Sitefinity, Drupal, Movable Type, WordPress, Jekyll, Gatsby</li>
-                    <li>Photoshop, Visual Studio, SVN, GitHub, Google Analytics (GA4), Omniture, Brightcove, JW Player, Google Search Console, Google Tag Manager, SpeedCurve, Chrome UX Report, DoubleClick for Publishers</li>
+                    <li>Photoshop, Visual Studio, SVN, GitHub, Google Analytics (GA4), Omniture, Brightcove, JW Player, Google Search Console, Google Tag Manager (including server-side), SpeedCurve, Chrome UX Report (CrUX), Lighthouse, DebugBear, Puppeteer, DoubleClick for Publishers</li>
                     <li>Agile (Scrum and Kanban) and Waterfall methodologies</li>
                     <li>AI-assisted development: Claude Code, Cursor, GitHub Copilot, ChatGPT</li>
-                    <li><strong>Specialties:</strong> Web Performance Optimization, Core Web Vitals (LCP, CLS, FCP), Critical CSS, Server-Side Rendering, React, Node.js, Technical <abbr title="Search Engine Optimization">SEO</abbr>, Semantic Accessible Markup, Progressive Enhancement and Cross-Browser Compatibility</li>
+                    <li><strong>Specialties:</strong> Web Performance Optimization, Core Web Vitals (LCP, CLS, INP, FCP, TTFB), Critical CSS, Server-Side Rendering, React, Node.js, Technical <abbr title="Search Engine Optimization">SEO</abbr>, Semantic Accessible Markup, Progressive Enhancement and Cross-Browser Compatibility</li>
                 </ul>
             </div>
         </section>
@@ -239,7 +246,7 @@
 <script src="//code.jquery.com/jquery.js"></script>
 <script src="//netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.js"></script>
 <script src="js/mustache.js"></script>
-<script src="js/cl.resume.js?v=20261215b"></script>
+<script src="js/cl.resume.js?v=20261219"></script>
  
         
 <script id="tpl-project" type="text/template">
